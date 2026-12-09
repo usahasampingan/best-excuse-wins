@@ -1,8 +1,8 @@
 # Best Excuse Wins
 
-![Best Excuse Wins](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)
-![Rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/usahasampingan/best-excuse-wins/rank.svg)
-![Reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/usahasampingan/best-excuse-wins/reward.svg)
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/usahasampingan/best-excuse-wins/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/usahasampingan/best-excuse-wins/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 One killer line: the funniest excuse for missing a deadline, in a single
 sentence. `main.py` is a deterministic Python program that writes that one
